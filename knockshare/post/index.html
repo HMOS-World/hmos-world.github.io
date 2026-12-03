@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>社交帖子 · 碰一碰分享</title>
+  <meta name="description" content="通过碰一碰分享打开的社交帖子：未安装应用时以与卡片一致的样式预览内容。">
+  <meta name="theme-color" content="#F2F3F5" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="../assets/app-icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body data-scene="post" data-bundle="com.huawei.hmos.world" data-assets="../assets">
+  <main class="page page--card">
+    <article class="post" id="content" hidden>
+      <div class="post__banner">
+        <div class="post__slides" id="post-slides" role="group" aria-roledescription="轮播图" tabindex="0"></div>
+        <button class="post__nav post__nav--prev" id="post-prev" type="button" aria-label="上一张">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg>
+        </button>
+        <button class="post__nav post__nav--next" id="post-next" type="button" aria-label="下一张">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>
+        </button>
+        <div class="post__dots" id="post-dots"></div>
+      </div>
+
+      <div class="post__main">
+        <div class="post__author">
+          <img class="avatar avatar--post" id="post-avatar" alt="" width="38" height="38" decoding="async">
+          <div class="post__who">
+            <span class="post__name" id="post-name"></span>
+            <span class="post__tag" id="post-tag"></span>
+          </div>
+          <span class="follow" aria-hidden="true">关注</span>
+        </div>
+        <p class="post__text" id="post-text"></p>
+      </div>
+
+      <section class="post__comments">
+        <div class="comments__head">
+          <span class="comments__title">评论 <em id="post-comment-total"></em></span>
+        </div>
+        <ul class="comments" id="post-comments"></ul>
+      </section>
+    </article>
+
+    <p class="empty" id="empty" hidden>这条内容不存在或已下线，请回到分享方的应用内重新分享，或<a data-install href="#" rel="noopener">安装应用</a>后打开完整内容。</p>
+
+    <section class="notes">
+      <h2 class="notes__title">为什么看到这个页面</h2>
+      <ul class="notes__list">
+        <li>当前设备未安装示例应用。</li>
+        <li>页面底部为应用安装入口：未安装时点击「安装」会前往应用市场。</li>
+        <li>安装应用后再次碰一碰，会直接进入这条帖子。</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="appbar">
+    <img class="appbar__icon" src="../assets/app-icon.svg" alt="" width="40" height="40">
+    <div class="appbar__text">
+      <span class="appbar__name">Knock Share</span>
+      <span class="appbar__desc">碰一碰，一步分享当前内容</span>
+    </div>
+    <a class="appbar__action" data-install href="#" rel="noopener">安装</a>
+  </footer>
+
+  <script src="../assets/applink.js"></script>
+</body>
+</html>
