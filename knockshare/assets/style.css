@@ -664,12 +664,14 @@ body {
 }
 
 .appbar__desc {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
   font-size: 12px;
   line-height: 16px;
   color: var(--text-3);
   overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
 }
 
 .appbar__action {
